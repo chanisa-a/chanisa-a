@@ -7,7 +7,7 @@
 
 *Welcome to my little corner of GitHub!*
 
-<img src="https://raw.githubusercontent.com/chanisa-a/chanisa-a/main/aum_pastel_study.gif" width="300" alt="AUM Pastel Study GIF">
+<img src="https://raw.githubusercontent.com/chanisa-a/chanisa-a/main/Pastel%20Kawaii%20Cozy%20Desk%20Animation.gif" width="300" alt="AUM Pastel Study GIF">
 
 💗 Learning something new every day  
 🌸 Turning ideas into code  
